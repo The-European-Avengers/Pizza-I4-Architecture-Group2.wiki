@@ -6,4 +6,3 @@
 * [Data Analysis](Data-Analysis)
 * [Experiment Implementation](Experiment-Implementation)
 * [Pizza Menu](Pizza-Menu)
-* [Ingredient Inventory](Pizza-Menu#ingredient-inventory)

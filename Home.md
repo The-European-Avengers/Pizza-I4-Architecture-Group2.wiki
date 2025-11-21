@@ -8,7 +8,7 @@ This wiki serves as the comprehensive documentation for our Master's project dev
 
 - Architectural Design: Detailed description of the chosen architecture style.
 
-- Experiment: Definition, setup, and execution of quality-attribute assessment tests.
+- [[Experiment]]: Definition, setup, and execution of quality-attribute assessment tests.
 
 - Results Analysis: Interpretation of the data collected during the experiments.
 

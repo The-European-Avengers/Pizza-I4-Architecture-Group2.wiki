@@ -1,9 +1,9 @@
 ## [[Home]]
 ### [[Experiment]]
 
-* [Experiment Scope](ExperimentScope)
-* [Experiment Execution](ExperimentExecution)
-* [Data Analysis](DataAnalysis)
-* [Experiment Implementation](ExperimentImplementation)
-* [Pizza Menu](PizzaMenu)
-* [Ingredient Inventory](PizzaMenu#ingredient-inventory)
+* [Experiment Scope](Experiment-Scope)
+* [Experiment Execution](Experiment-Execution)
+* [Data Analysis](Data-Analysis)
+* [Experiment Implementation](Experiment-Implementation)
+* [Pizza Menu](Pizza-Menu)
+* [Ingredient Inventory](Pizza-Menu#ingredient-inventory)

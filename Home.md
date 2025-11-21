@@ -16,3 +16,4 @@ This wiki serves as the comprehensive documentation for our Master's project dev
 - Jeremy Alexander Ramírez Galeotti
 - Jonathan Brocksieper
 - Miguel Aréjula Aísa
+- Md Touhiduzzaman Sagor
